@@ -40,7 +40,7 @@ EduPath is an educational platform that helps students discover career paths, as
   - `career_paths` - Career information and descriptions
 
 ### Development Tools
-- **Bun** - Fast JavaScript package manager and runtime
+- **npm** - Package manager for installing dependencies
 - **ESLint** - Code quality and style consistency
 - **PostCSS** - CSS processing for Tailwind CSS
 
@@ -119,17 +119,18 @@ All UI components from shadcn/ui including buttons, dialogs, forms, tables, card
 ## Running the Project Locally
 
 ### Prerequisites
-- **Bun** - Download from [bun.sh](https://bun.sh) or use npm/yarn as alternative
+- **Node.js** - Download from [nodejs.org](https://nodejs.org/)
+- **npm** - Comes with Node.js
 - **Code Editor** - VS Code or similar
 - **Supabase Account** - For database setup (optional, can use mock data)
 
 ### Step 1: Install Dependencies
 
 ```bash
-bun install
+npm install
 ```
 
-This installs all packages listed in `package.json` and locks versions with `bun.lockb`.
+This installs all packages listed in `package.json`.
 
 ### Step 2: Environment Setup
 
@@ -145,7 +146,7 @@ If you don't have Supabase configured, the app uses mock data from `src/data/rea
 ### Step 3: Start Development Server
 
 ```bash
-bun run dev
+npm run dev
 ```
 
 The app opens at `http://localhost:5173` with hot module replacement enabled.
@@ -153,7 +154,7 @@ The app opens at `http://localhost:5173` with hot module replacement enabled.
 ### Step 4: Build for Production
 
 ```bash
-bun run build
+npm run build
 ```
 
 This creates an optimized production build in the `dist/` folder.
@@ -161,7 +162,7 @@ This creates an optimized production build in the `dist/` folder.
 ### Step 5: Preview Production Build
 
 ```bash
-bun run preview
+npm run preview
 ```
 
 ## Configuration Files
@@ -177,14 +178,14 @@ bun run preview
 
 ```bash
 # Development
-bun run dev              # Start dev server
+npm run dev              # Start dev server
 
 # Building
-bun run build            # Create production build
-bun run preview          # Preview production build locally
+npm run build            # Create production build
+npm run preview          # Preview production build locally
 
 # Code Quality
-bun run lint             # Check code with ESLint
+npm run lint             # Check code with ESLint
 ```
 
 ---
